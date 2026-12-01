@@ -19,7 +19,7 @@ const Contact = () => {
         <div className='col-span-3 w-full h-auto shadow-lg shadow-gray-100 hover:shadow-[#00bfff] rounded-xl lg:p-4  hover:scale-105 ease-in duration-300'>
           <div className='p-4'>
             <form
-              action='https://getform.io/f/08ebcd37-f5b5-45be-8c13-714f011ce060'
+              action='https://forminit.com/f/qj5f3gveshm'
               method='POST'
               encType='multipart/form-data'>
               <div className='grid md:grid-cols-2 gap-4 w-full py-2'>
@@ -30,17 +30,17 @@ const Contact = () => {
                   <input
                     className='border-2 rounded-lg p-3 flex bg-[#121212] text-gray-100 border-gray-600'
                     type='text'
-                    name='name'
+                    name="fi-sender-fullName" required
                   />
                 </div>
                 <div className='flex flex-col'>
                   <label className='uppercase text-sm text-gray-100 py-2'>
-                    Phone Number
+                    Phone Number (E.164 format)
                   </label>
                   <input
                     className='border-2 rounded-lg p-3 flex bg-[#121212] text-gray-100 border-gray-600'
                     type='text'
-                    name='phone'
+                    name="fi-sender-phone"
                   />
                 </div>
               </div>
@@ -51,7 +51,7 @@ const Contact = () => {
                 <input
                   className='border-2 rounded-lg p-3 flex bg-[#121212] text-gray-100 border-gray-600'
                   type='email'
-                  name='email'
+                  name="fi-sender-email" required
                 />
               </div>
               <div className='flex flex-col py-2'>
@@ -61,7 +61,7 @@ const Contact = () => {
                 <input
                   className='border-2 rounded-lg p-3 flex bg-[#121212] text-gray-100 border-gray-600'
                   type='text'
-                  name='subject'
+                  name="fi-text-subject"
                 />
               </div>
               <div className='flex flex-col py-2'>
@@ -71,7 +71,8 @@ const Contact = () => {
                 <textarea
                   className='border-2 rounded-lg p-3 flex bg-[#121212] text-gray-100 border-gray-600'
                   rows='10'
-                  name='message'></textarea>
+                  name="fi-text-message" required>
+                  </textarea>
               </div>
               <button className='w-full p-4 text-gray-100 mt-4'>
                 Send Message
