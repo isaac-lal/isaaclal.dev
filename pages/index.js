@@ -11,7 +11,7 @@ export default function Home() {
     <div>
       <Head>
         <title>Isaac Lal | Web Developer</title>
-        <meta name="description" content="Hey there! I'm a Web Developer specializing in creating interactive and aesthetic websites." />
+        <meta name="description" content="I am a Web Developer specializing in creating interactive and aesthetic websites with new technology and tools." />
         <link rel="icon" href="/fav.png" />
       </Head>
     <Main />

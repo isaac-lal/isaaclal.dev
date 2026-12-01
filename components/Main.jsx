@@ -32,7 +32,7 @@ const Main = () => {
       sequence={[
         'A Web Developer',
         3000, 
-        'A Game Developer',
+        'A Software Engineer',
         3000,
         'A Computer Science Major',
         3000,
@@ -47,7 +47,7 @@ const Main = () => {
     />
           </h2>
           <p className='py-4 text-gray-100 sm:max-w-[70%] m-auto'>
-              I build interactive projects and improve my coding skills by learning new tools and technologies.
+              I am a Web Developer specializing in creating interactive and aesthetic websites with new technology and tools.
           </p>
           <div className='flex items-center justify-between max-w-[330px] m-auto py-4'>
             <a
