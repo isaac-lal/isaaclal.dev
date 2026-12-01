@@ -3,6 +3,7 @@ import React from 'react';
 import { AiOutlineMail } from 'react-icons/ai';
 import { BsFillPersonLinesFill } from 'react-icons/bs';
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa';
+import { TypeAnimation } from 'react-type-animation';
 
 const Main = () => {
   return (
@@ -17,10 +18,27 @@ const Main = () => {
           <h1 className='py-4 text-gray-400'>
             Hi, I&#39;m <span className='text-[#00bfff]'> Isaac</span>
           </h1>
-          <h1 className='py-2 text-gray-400'>A Web Developer</h1>
+          <h2 className='py-2 text-gray-300'>
+            <TypeAnimation
+      sequence={[
+        'A Web Developer',
+        3000, 
+        'A Game Developer',
+        3000,
+        'A Computer Science Major',
+        3000,
+        'A Coder',
+        3000,
+        'A Student',
+        3000,
+      ]}
+      wrapper="span"
+      speed={50}
+      repeat={Infinity}
+    />
+          </h2>
           <p className='py-4 text-gray-100 sm:max-w-[70%] m-auto'>
-            I’m focused on building responsive front-end web applications
-            integrating back-end technologies.
+              I build interactive projects and improve my coding skills by learning new tools and technologies.
           </p>
           <div className='flex items-center justify-between max-w-[330px] m-auto py-4'>
             <a
