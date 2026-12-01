@@ -1,11 +1,20 @@
+"use client";
 import React from 'react';
+import { useEffect } from "react";
 import Image from 'next/image';
 import Link from 'next/link';
 import About_IMG from '../public/assets/about.jpg';
+import AOS from "aos";
+import "aos/dist/aos.css";
 
 const About = () => {
+  useEffect(() => {
+      AOS.init({ duration: 2000, once: true });
+    }, []);
+
   return (
     <div
+      data-aos="flip-right"
       id='about'
       className='w-full md:h-screen p-2 flex items-center py-16'>
       <div className='max-w-[1240px] m-auto md:grid grid-cols-3 gap-8'>
