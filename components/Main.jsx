@@ -1,13 +1,22 @@
+"use client";
 import Link from 'next/link';
 import React from 'react';
+import { useEffect } from "react";
 import { AiOutlineMail } from 'react-icons/ai';
 import { BsFillPersonLinesFill } from 'react-icons/bs';
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa';
 import { TypeAnimation } from 'react-type-animation';
+import AOS from "aos";
+import "aos/dist/aos.css";
 
 const Main = () => {
+   useEffect(() => {
+    AOS.init({ duration: 2000, once: true });
+  }, []);
+
   return (
     <div
+      data-aos="fade-up"
       id='home'
       className='w-full h-screen text-center'>
       <div className='max-w-[1240px] w-full h-full mx-auto p-2 flex justify-center items-center'>
