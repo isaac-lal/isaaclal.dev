@@ -1,5 +1,7 @@
+"use client";
 import Image from 'next/image';
 import React from 'react';
+import { useEffect } from "react";
 import HTML_IMG from '../public/assets/skills/html.png';
 import CSS_IMG from '../public/assets/skills/css.png';
 import JavaScript_IMG from '../public/assets/skills/javascript.png';
@@ -12,10 +14,17 @@ import Express_IMG from '../public/assets/skills/express.png';
 import Next_IMG from '../public/assets/skills/next.png';
 import Tailwind_IMG from '../public/assets/skills/tailwind.png';
 import Git_IMG from '../public/assets/skills/git.png';
+import AOS from "aos";
+import "aos/dist/aos.css";
 
 const Skills = () => {
+  useEffect(() => {
+    AOS.init({ duration: 2000, once: true });
+  }, []);
+
   return (
     <div
+      data-aos="zoom-in"
       id='skills'
       className='w-full lg:h-screen p-2'>
       <div className='max-w-[1240px] mx-auto flex flex-col justify-center h-full'>
