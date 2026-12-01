@@ -1,16 +1,24 @@
+"use client";
 import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
-
+import { useEffect } from "react";
 // import WeatherApp_Img from '../public/assets/projects/weatherapp.jpg';
 // import BlogPost_IMG from '../public/assets/projects/blogpost.jpg';
 // import BillSplitter_IMG from '../public/assets/projects/billsplitter.jpg';
 // import EcommerceDashboard_IMG from '../public/assets/projects/ecommercedashboard.jpg';
 import WIP_IMG from '../public/assets/projects/wip.png';
+import AOS from "aos";
+import "aos/dist/aos.css";
 
 const Projects = () => {
+  useEffect(() => {
+    AOS.init({ duration: 800, once: true });
+  }, []);
+
   return (
     <div
+      data-aos="fade-up-left"
       id='projects'
       className='w-full'>
       <div className='max-w-[1240px] mx-auto px-2 py-16'>
