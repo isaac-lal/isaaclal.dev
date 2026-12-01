@@ -13,12 +13,12 @@ import "aos/dist/aos.css";
 
 const Projects = () => {
   useEffect(() => {
-    AOS.init({ duration: 800, once: true });
+    AOS.init({ duration: 2000, once: true });
   }, []);
 
   return (
     <div
-      data-aos="fade-up-left"
+      data-aos="fade-up"
       id='projects'
       className='w-full'>
       <div className='max-w-[1240px] mx-auto px-2 py-16'>
